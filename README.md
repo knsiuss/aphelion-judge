@@ -40,6 +40,16 @@ All release metrics are frozen and publicly auditable at [`knss12/aphelion-judge
 | Exp-01: Direct-JSON Baseline (No CoT) | 3.82B | 96.37% | 0.562 | **0.872** | 0.415 | **7.33** | **645.6 ms** |
 | **Aphelion-Judge-3.8B (Merged FP16 Release)** | **3.82B** | **100.0%** | **0.7669** | 0.7398 | **0.7960** | 42.86 | 1,994.3 ms |
 
+### 3. Cross-Model Comparison (3B–72B Baselines)
+
+| Model | JSON % | Acc % | F1-Fail | Precision | Recall | Avg Tokens | Latency `p50` | Latency `p95` |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Aphelion-Judge-3.8B** | 99.0% | **80.8%** | **0.8013** | 0.8399 | 0.766 | 42.1 | **2,003.9 ms** | **2,640.0 ms** |
+| `Phi-3-mini-4k` (Base 3.8B) | 99.1% | 78.5% | 0.7512 | **0.9091** | 0.640 | 51.6 | 2,354.7 ms | 3,770.1 ms |
+| `Qwen2.5-3B-Instruct` | 99.7% | 71.7% | 0.7579 | 0.6622 | **0.886** | **39.7** | 2,633.9 ms | 3,652.4 ms |
+| `Qwen2.5-7B-Instruct` (4-bit) | 82.3% | 67.9% | 0.8053 | 0.8169 | 0.794 | 38.9 | 3,172.7 ms | 4,896.3 ms |
+| `Qwen2.5-72B` (Cloud API) | **100.0%** | **88.9%** | **0.8880** | 0.8961 | 0.880 | 44.3 | 1,234.5 ms | 2,107.2 ms |
+
 ---
 
 ## Quickstart
